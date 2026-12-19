@@ -4,13 +4,11 @@
 
 #define MAX 100
 
-/* Union for Meter Information */
 typedef union {
     char digitalMeterID[30];
     char conventionalMeterID[30];
 } MeterInfo;
 
-/* Structure for Consumer Details */
 typedef struct {
     int consumerID;
     char name[50];
@@ -22,7 +20,6 @@ typedef struct {
 Consumer consumers[MAX];
 int totalConsumers = 0;
 
-/* Read String */
 void readLine(char text[], int size)
 {
     if (fgets(text, size, stdin) != NULL) {
@@ -30,7 +27,7 @@ void readLine(char text[], int size)
     }
 }
 
-/* Read Integer */
+
 int readInt(const char prompt[])
 {
     char input[100];
@@ -47,7 +44,6 @@ int readInt(const char prompt[])
     }
 }
 
-/* Find Consumer */
 int findConsumer(int id)
 {
     int i;
@@ -60,7 +56,6 @@ int findConsumer(int id)
     return -1;
 }
 
-/* Register Consumer */
 void registerConsumer(void)
 {
     Consumer *ptr;
@@ -117,7 +112,6 @@ void registerConsumer(void)
     printf("\nConsumer registered successfully!\n");
 }
 
-/* Display Consumer Details */
 void displayConsumers(void)
 {
     int i;
@@ -153,7 +147,7 @@ void displayConsumers(void)
     }
 }
 
-/* Main Function for Individual Testing */
+
 int main(void)
 {
     int choice;
